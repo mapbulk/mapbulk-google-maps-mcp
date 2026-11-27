@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mapbulk/mapbulk",
+  "title": "MapBulk",
+  "description": "Google Maps business leads with the emails they publish and website context.",
+  "websiteUrl": "https://mapbulk.com/docs/?article=mcp",
+  "repository": {
+    "url": "https://github.com/mapbulk/mapbulk-google-maps-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mapbulk.com/mcp"
+    }
+  ]
+}
