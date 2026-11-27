@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mapbulk": {
+      "type": "http",
+      "url": "https://api.mapbulk.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MAPBULK_API_KEY}"
+      }
+    }
+  }
+}

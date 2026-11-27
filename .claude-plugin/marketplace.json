@@ -1,0 +1,15 @@
+{
+  "name": "mapbulk",
+  "owner": {
+    "name": "Strejaru Mihai PFA",
+    "email": "support@mapbulk.com"
+  },
+  "plugins": [
+    {
+      "name": "mapbulk",
+      "source": "./",
+      "description": "MapBulk is a Google Maps lead scraper that adds the emails businesses publish on their own websites, plus website context, for cold outreach."
+    }
+  ],
+  "description": "MapBulk for AI agents: the MapBulk MCP server plus a skill that teaches agents to build lead lists from Google Maps with published emails."
+}

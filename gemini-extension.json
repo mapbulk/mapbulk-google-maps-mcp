@@ -1,0 +1,21 @@
+{
+  "name": "mapbulk",
+  "version": "1.0.0",
+  "description": "MapBulk is a Google Maps lead scraper that adds the emails businesses publish on their own websites, plus website context, for cold outreach.",
+  "mcpServers": {
+    "mapbulk": {
+      "httpUrl": "https://api.mapbulk.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MAPBULK_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "MapBulk API key",
+      "description": "API key from app.mapbulk.com (API, MCP & CLI). Needs the Scale or Max plan.",
+      "envVar": "MAPBULK_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

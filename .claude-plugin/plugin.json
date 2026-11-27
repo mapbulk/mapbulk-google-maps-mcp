@@ -1,0 +1,22 @@
+{
+  "name": "mapbulk",
+  "version": "1.0.0",
+  "description": "MapBulk is a Google Maps lead scraper that adds the emails businesses publish on their own websites, plus website context, for cold outreach.",
+  "author": {
+    "name": "Strejaru Mihai PFA",
+    "email": "support@mapbulk.com",
+    "url": "https://mapbulk.com/"
+  },
+  "homepage": "https://mapbulk.com/",
+  "license": "MIT",
+  "keywords": [
+    "leads",
+    "google-maps",
+    "b2b",
+    "email",
+    "cold-outreach",
+    "prospecting",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://mapbulk.com/privacy-policy"
+}
